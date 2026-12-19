@@ -1,0 +1,25 @@
+---
+layout: default
+title: AI智能体实战
+description: 《AI智能体实战》第二版的分章拆书笔记。
+permalink: /notes/book-notes/ai-agents-in-action/
+series_key: ai-agents-in-action
+---
+<section class="page-intro">
+  <a class="text-link" href="{{ '/notes/book-notes/' | relative_url }}">← 拆书笔记</a>
+  <h1>AI智能体实战<span class="heading-dot">.</span></h1>
+  <p>跟随《AI智能体实战》第二版，按章节梳理概念、实践路线和阅读要点。</p>
+</section>
+{% assign series_posts = site.posts | where: 'series', page.series_key | sort: 'series_order' %}
+<section class="section" aria-labelledby="series-notes-title">
+  <div class="section-heading"><h2 id="series-notes-title">系列文章</h2><span class="note-count">{{ series_posts.size }} 篇</span></div>
+  <div class="post-list">
+    {% for post in series_posts %}
+    <article class="post-item">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+      <div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div>
+      <span class="post-arrow" aria-hidden="true">↗</span>
+    </article>
+    {% endfor %}
+  </div>
+</section>
