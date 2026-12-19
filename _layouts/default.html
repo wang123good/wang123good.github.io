@@ -15,7 +15,10 @@
       <header class="site-header">
         <a class="brand" href="{{ '/' | relative_url }}" aria-label="返回首页">
           <img class="brand-mark" src="{{ '/assets/img/learning-mascot.svg' | relative_url }}" alt="" width="39" height="39">
-          <span>{{ site.title | escape }}</span>
+          <span class="brand-copy">
+            <span class="brand-name">AndyWong</span>
+            <span class="brand-detail">20年CT从业 软开 软工 项目 合规</span>
+          </span>
         </a>
         <nav aria-label="主导航">
           <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>首页</a>
