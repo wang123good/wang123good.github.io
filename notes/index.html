@@ -1,0 +1,42 @@
+---
+layout: default
+title: 全部笔记
+description: 按时间浏览学习笔记，也可以按标签查找。
+permalink: /notes/
+---
+<section class="page-intro">
+  <p class="eyebrow">THE NOTEBOOK</p>
+  <h1>全部笔记<span class="heading-dot">.</span></h1>
+  <p>在这里整理思路，记录从问题到答案的过程。</p>
+</section>
+
+{% if site.tags.size > 0 %}
+<section class="tag-section" aria-labelledby="tags-title">
+  <h2 id="tags-title">按标签浏览</h2>
+  <div class="tag-list">{% assign sorted_tags = site.tags | sort %}{% for tag in sorted_tags %}<a class="tag" href="#tag-{{ tag[0] | slugify: 'raw' }}">{{ tag[0] | escape }} <span>{{ tag[1].size }}</span></a>{% endfor %}</div>
+</section>
+{% endif %}
+
+<section class="section archive-section" aria-labelledby="archive-title">
+  <div class="section-heading"><div><p class="eyebrow">CHRONOLOGICAL ARCHIVE</p><h2 id="archive-title">按时间浏览</h2></div><span class="note-count">{{ site.posts.size }} 篇</span></div>
+  {% if site.posts.size > 0 %}
+  <div class="post-list">
+    {% for post in site.posts %}
+    <article class="post-item">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
+      <div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</div>
+      <span class="post-arrow" aria-hidden="true">↗</span>
+    </article>
+    {% endfor %}
+  </div>
+  {% else %}<p class="empty-state">这里还没有笔记。可以从 README 的写作说明开始。</p>{% endif %}
+</section>
+
+{% if site.tags.size > 0 %}
+<section class="tag-archive" aria-labelledby="tag-archive-title">
+  <div class="section-heading"><div><p class="eyebrow">TOPICS</p><h2 id="tag-archive-title">主题索引</h2></div></div>
+  {% for tag in sorted_tags %}
+  <div class="tag-group" id="tag-{{ tag[0] | slugify: 'raw' }}"><h3>{{ tag[0] | escape }}</h3><ul>{% for post in tag[1] %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time></li>{% endfor %}</ul></div>
+  {% endfor %}
+</section>
+{% endif %}
