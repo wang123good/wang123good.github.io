@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">暖调笔记搭档</title>
+  <desc id="desc">暖杏色徽章里是一位棕发、圆眼镜、珊瑚色围巾的卡通人物，旁边有一支金色铅笔。</desc>
+  <defs>
+    <linearGradient id="apricot" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe6bc"/><stop offset="1" stop-color="#f5b77e"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2=".85" y2="1"><stop stop-color="#ffdfb5"/><stop offset="1" stop-color="#f4ac83"/></linearGradient>
+    <linearGradient id="hair" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#814833"/><stop offset="1" stop-color="#482821"/></linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#df7050"/><stop offset="1" stop-color="#bd472f"/></linearGradient>
+    <clipPath id="badge"><circle cx="160" cy="160" r="152"/></clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="155" fill="#ffedcf" stroke="#944b34" stroke-width="4"/>
+  <circle cx="160" cy="160" r="146" fill="url(#apricot)" stroke="#f8cf9f" stroke-width="2"/>
+  <g clip-path="url(#badge)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 215Q65 177 78 211t-17 40M238 72q6-21 22-24m-13 82q24-2 29-20" fill="none" stroke="#fff1d6" stroke-width="3" opacity=".65"/>
+    <path d="M72 102q3 11 14 14-11 3-14 14-3-11-14-14 11-3 14-14Z" fill="#fff5e0"/>
+    <circle cx="60" cy="150" r="4" fill="#fff4d9"/>
+    <circle cx="264" cy="203" r="5" fill="#fff4d9"/>
+    <g transform="rotate(23 246 112)" stroke="#713927" stroke-width="3.8">
+      <path d="M238 85q0-8 8-8t8 8v57l-8 15-8-15Z" fill="#eea749"/>
+      <path d="M238 85q0-8 8-8t8 8v10h-16Z" fill="#df765a"/>
+      <path d="M239 140h14l-7 17Z" fill="#fff0cb"/>
+      <path d="M244 151l2 6 3-6" fill="none"/>
+    </g>
+    <path d="M65 309c2-37 25-63 61-69 16-2 48-2 64 0 36 6 60 32 65 69l2 11H63Z" fill="#954936" stroke="#62392e" stroke-width="5"/>
+    <path d="M87 304c8-23 19-36 31-41m111 42c-6-19-16-33-29-41" stroke="#b3674b" stroke-width="5" fill="none"/>
+    <path d="M135 220h44l3 32-22 16-25-17Z" fill="#eda479" stroke="#65392d" stroke-width="5"/>
+    <path d="M93 159c-17-40 3-77 29-93 25-15 55-17 80-1 20 13 28 39 26 68-1 19-8 39-12 49H98Z" fill="url(#hair)" stroke="#583128" stroke-width="5"/>
+    <path d="M104 155c-18-14-32-1-26 16 4 14 14 18 27 15m104-31c19-14 31-1 25 16-4 14-13 18-26 15" fill="#f2aa81" stroke="#68392a" stroke-width="4.5"/>
+    <path d="M88 167q5-1 9 5m128-5q-5-1-9 5" fill="none" stroke="#b86852" stroke-width="3"/>
+    <path d="M99 132c2-34 27-57 60-57 36 0 59 23 60 60l-2 40c-3 34-29 62-58 62-32 0-57-27-59-59Z" fill="url(#skin)" stroke="#603a2e" stroke-width="4.5"/>
+    <path d="M96 150c-9-22-12-48 6-70 15-19 40-29 65-27 20 2 34 8 43 22 13 1 23 9 25 21 3 15-3 30-14 38-3-15-13-27-27-34-17 21-43 30-68 26 4-4 6-9 6-14-8 13-17 18-27 20l-3 18Z" fill="url(#hair)" stroke="#583128" stroke-width="5"/>
+    <path d="M107 108c12-24 38-38 65-36m-41 37c16 1 39-7 53-18" fill="none" stroke="#bc7752" stroke-width="4.5" opacity=".8"/>
+    <path d="M115 140q12-7 22-2m39 0q11-5 21 2" fill="none" stroke="#784733" stroke-width="3.6"/>
+    <path d="M96 156l12 3m40 1q9-6 18 0m40-1 13-3" fill="none" stroke="#633c2d" stroke-width="5"/>
+    <g fill="#fff0ce" fill-opacity=".35" stroke="#633c2d" stroke-width="5">
+      <circle cx="128" cy="162" r="21"/><circle cx="185" cy="162" r="21"/>
+    </g>
+    <path d="M122 165q5-7 10 0m47 0q5-7 11 0" fill="none" stroke="#563328" stroke-width="4.7"/>
+    <path d="M157 169q-4 12 2 13" fill="none" stroke="#bf7959" stroke-width="3.2"/>
+    <ellipse cx="117" cy="192" rx="10" ry="5.5" fill="#e78066" opacity=".74"/><ellipse cx="195" cy="192" rx="10" ry="5.5" fill="#e78066" opacity=".74"/>
+    <path d="M145 197q12 8 24 0-3 13-12 13t-12-13Z" fill="#753c30" stroke="#753c30" stroke-width="2.3"/>
+    <path d="M123 233q33 13 67 0l8 17q-30 22-77 1Z" fill="url(#red)" stroke="#794134" stroke-width="4.6"/>
+    <path d="M168 255q10 13 11 40l20-8q-2-24-13-40Z" fill="url(#red)" stroke="#794134" stroke-width="4.3"/>
+    <path d="M132 244q17 6 31 4m14 15q6 10 7 20" fill="none" stroke="#f49b72" stroke-width="3.5"/>
+  </g>
+</svg>
