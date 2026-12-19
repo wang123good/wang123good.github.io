@@ -15,7 +15,7 @@
       <header class="site-header">
         <a class="brand" href="{{ '/' | relative_url }}" aria-label="返回首页">
           <span class="brand-mark" aria-hidden="true">W.</span>
-          <span>学习与写作</span>
+          <span>{{ site.title | escape }}</span>
         </a>
         <nav aria-label="主导航">
           <a href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>首页</a>
